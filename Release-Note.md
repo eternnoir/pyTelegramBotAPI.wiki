@@ -1,5 +1,9 @@
 # Release Note
 
+## v0.3.6
+* New type File supported.
+* New method download_file added.
+
 ## v0.3.5
 * Hotfix handler lambda bug.
 
