@@ -1,5 +1,14 @@
 # Release Note
 
+## v0.3.8
+* Add webhook support.
+* Better error handling.
+* Add threaded parameter for telebot constructor. Allowing users to decide telebot to use thread for polling method.
+
+## v0.3.7
+* Bug fix : fix race-condition for register_for_reply.
+* Add timeout parameter for polling method
+
 ## v0.3.6
 * New type File supported.
 * New method download_file added.
