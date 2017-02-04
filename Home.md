@@ -1,1 +1,1 @@
-Welcome to the pyTelegramBotAPI wiki!
+کیر خر
