@@ -5,7 +5,7 @@
 [![Download Month](https://img.shields.io/pypi/v/pyTelegramBotAPI.svg)](https://pypi.python.org/pypi/pyTelegramBotAPI)
 [![Build Status](https://travis-ci.org/eternnoir/pyTelegramBotAPI.svg?branch=master)](https://travis-ci.org/eternnoir/pyTelegramBotAPI)
 
-  * [Primeros Pasos.](#getting-started)
+  * [Primeros Pasos.](#primeros-pasos)
   * [Escribiendo el Primer Bot](#writing-your-first-bot)
     * [Prerrequisitos](#prerequisites)
     * [Un simple Bot, que devuelve lo que tu enviaste](#a-simple-echo-bot)
